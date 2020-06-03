@@ -3,6 +3,10 @@ if (SYSTEM_INC_PATH)
     include_directories (${SYSTEM_INC_PATH})
 endif()
 
+if(NOT DEFINED CMAKE_TARGET_DIR)
+        set(CMAKE_TARGET_DIR /usr/lib)
+endif()
+
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++14 -lstdc++ -lpthread -lrt -lm -lglib-2.0")
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -std=c99 -lstdc -lpthread -lrt -lm -lglib-2.0")
 

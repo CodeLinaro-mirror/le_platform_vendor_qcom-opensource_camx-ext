@@ -28,4 +28,4 @@ set (SYSTEM_INCLUDE_HEADERS
 
 install(FILES ${CAMERA_INCLUDE_HEADERS} DESTINATION include/camera )
 install(FILES ${SYSTEM_INCLUDE_HEADERS} DESTINATION include/system )
-install(TARGETS camera_metadata LIBRARY DESTINATION /usr/lib/ )
+install(TARGETS camera_metadata LIBRARY DESTINATION ${CMAKE_TARGET_DIR} )
